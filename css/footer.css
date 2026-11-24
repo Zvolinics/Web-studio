@@ -1,11 +1,20 @@
+.footer-section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
 footer {
   background-color: var(--navy-blue);
 }
 
 footer .page-logo {
+  display: block;
+  margin-bottom: 16px;
+
   color: var(--cloud);
 }
 
 .footer-text {
+  width: 264px;
   color: var(--cloud);
 }

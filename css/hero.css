@@ -1,8 +1,15 @@
 .hero {
+  padding-top: 188px;
+  padding-bottom: 188px;
   background-color: var(--navy-blue);
 }
 
 .hero-title {
+  max-width: 496px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 48px;
+
   font-weight: 700;
   font-size: 56px;
   line-height: 1.07;
@@ -11,6 +18,13 @@
 }
 
 .hero-btn {
+  display: flex;
+
+  min-width: 169px;
+  padding: 16px 32px;
+  margin-left: auto;
+  margin-right: auto;
+
   font-weight: 500;
   letter-spacing: 0.04em;
   color: var(--white);

@@ -2,6 +2,23 @@
   background: var(--cloud);
 }
 
+#team .section-title {
+  margin-bottom: 72px;
+}
+
+.team-list {
+  display: flex;
+  gap: 24px;
+}
+
+.team-list-item {
+  width: calc((100% - 3 * 24px) / 4);
+}
+
+.team-list-text-wrapper {
+  padding: 32px 16px;
+}
+
 .team-list-title {
   font-weight: 500;
   font-size: 20px;

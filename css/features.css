@@ -1,4 +1,16 @@
+.features-list {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.features-item {
+  width: calc((100% - 3 * 24) / 4);
+}
+
 .features-title {
+  margin-bottom: 8px;
+
   font-weight: 500;
   font-size: 20px;
 
