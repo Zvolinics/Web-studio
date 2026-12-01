@@ -8,6 +8,19 @@
   width: calc((100% - 3 * 24) / 4);
 }
 
+.features-svg-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 112px;
+  margin-bottom: 8px;
+
+  background-color: var(--cloud);
+  border: 1px solid var(--light-slate);
+  border-radius: 4px;
+}
+
 .features-title {
   margin-bottom: 8px;
 

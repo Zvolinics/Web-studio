@@ -13,10 +13,15 @@
 
 .team-list-item {
   width: calc((100% - 3 * 24px) / 4);
+  box-shadow:
+    0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16),
+    0 1px 6px 0 rgba(46, 47, 66, 0.08);
 }
 
 .team-list-text-wrapper {
   padding: 32px 16px;
+  background-color: var(--white);
 }
 
 .team-list-title {
@@ -30,4 +35,37 @@
 
 .team-list-text {
   text-align: center;
+  margin-bottom: 8px;
+}
+
+.team-social-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 24px;
+}
+
+.team-social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  background-color: var(--iris);
+
+  border-radius: 100%;
+
+  transition: background-color 250ms var(--transition-animation);
+}
+
+.team-social-link:hover,
+.team-social-link:focus {
+  background-color: var(--ocean);
+}
+
+.team-social-svg {
+  display: block;
 }

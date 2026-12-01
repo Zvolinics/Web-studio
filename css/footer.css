@@ -1,10 +1,12 @@
 .footer-section {
   padding-top: 100px;
   padding-bottom: 100px;
+  background-color: var(--navy-blue);
 }
 
-footer {
-  background-color: var(--navy-blue);
+.footer-section .container {
+  display: flex;
+  gap: 120px;
 }
 
 footer .page-logo {
@@ -17,4 +19,36 @@ footer .page-logo {
 .footer-text {
   width: 264px;
   color: var(--cloud);
+}
+
+.footer-social-text {
+  font-weight: 500;
+  color: var(--white);
+  margin-bottom: 16px;
+}
+
+.footer-social-list {
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+}
+
+.footer-social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  background-color: var(--iris);
+  border-radius: 100%;
+
+  transition: background-color 250ms var(--transition-animation);
+}
+
+.footer-social-link:hover,
+.footer-social-link:focus {
+  background-color: var(--green);
 }

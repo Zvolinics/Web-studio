@@ -1,5 +1,5 @@
 #portfolio .section-title {
-  padding-bottom: 72px;
+  margin-bottom: 72px;
 }
 
 .portfolio-list {
@@ -10,7 +10,33 @@
 }
 
 .portfolio-item {
-  width: calc((100% - 2 * 24) / 3);
+  width: calc((100% - 2 * 24px) / 3);
+}
+
+.portfolio-image-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  padding: 40px 32px;
+
+  background-color: var(--iris);
+  color: var(--cloud);
+
+  transform: translateY(100%);
+  transition: transform 250ms var(--transition-animation);
+}
+
+.portfolio-item:hover .portfolio-image-overlay {
+  transform: translateY(0);
 }
 
 .portfolio-title {
@@ -24,4 +50,14 @@
 
 .portfolio-text-wrapper {
   padding: 32px 16px;
+  border-top: none;
+  border: 1px solid var(--cornflower);
+  transition: box-shadow 250ms var(--transition-animation);
+}
+
+.portfolio-item:hover .portfolio-text-wrapper {
+  box-shadow:
+    0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16),
+    0 1px 6px 0 rgba(46, 47, 66, 0.08);
 }

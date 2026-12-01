@@ -2,6 +2,17 @@
   padding-top: 188px;
   padding-bottom: 188px;
   background-color: var(--navy-blue);
+
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(46, 47, 66, 0.7) 0%,
+      rgba(46, 47, 66, 0.7) 100%
+    ),
+    url(../img/hero-section/desktop/hero-bg.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }
 
 .hero-title {
@@ -32,4 +43,13 @@
   border-radius: 4px;
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
   background: var(--iris);
+
+  border: none;
+
+  transition: background-color 250ms var(--transition-animation);
+}
+
+.hero-btn:hover,
+.hero-btn:focus {
+  background-color: var(--ocean);
 }
